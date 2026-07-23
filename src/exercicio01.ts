@@ -48,3 +48,5 @@ function calcularValorTotalEstoque(lista: Produto[]): number {
 }
 const valorTotal = calcularValorTotalEstoque(produtos);
 console.log(`Valor total em estoque: R$ ${valorTotal.toFixed(2)}`);
+
+export {produtos, Produto}
