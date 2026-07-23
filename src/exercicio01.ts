@@ -15,7 +15,7 @@ interface Produto {
 };
 
 //3
-const produtos: Produto[] = [
+let produtos: Produto[] = [
   {
     id: 1,
     nome: "Teclado Gamer",
@@ -26,14 +26,14 @@ const produtos: Produto[] = [
   {
     id: 2,
     nome: "Mouse Gamer",
-    preco: 120.50,
+    preco: 150.00,
     quantidade: 15,
     idCategoria: 1
   },
   {
     id: 3,
     nome: "Monitor 32 polegadas",
-    preco: 899.90,
+    preco: 500.00,
     quantidade: 5,
     idCategoria: 2
   }
